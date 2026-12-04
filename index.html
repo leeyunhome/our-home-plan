@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>우리 집 2027</title>
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --bg:#ffffff; --soft:#f6f8fa; --accent:#0969da; --warn:#9a6700; --warnbg:#fff8c5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --bg:#0d1117; --soft:#151b23; --accent:#4493f8; --warn:#d29922; --warnbg:#2e2a1f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; line-height:1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 1.6rem; margin: 8px 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .sub { color: var(--muted); font-size: .9rem; margin: 0 0 16px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 8px; }
+  nav a { font-size:.85rem; padding:4px 10px; border:1px solid var(--line); border-radius:999px; color:var(--accent); text-decoration:none; }
+  .card { background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:12px 0; }
+  .warn { background:var(--warnbg); border-color: var(--warn); }
+  .warn b, .tag-warn { color: var(--warn); }
+  table { width:100%; border-collapse: collapse; font-size:.92rem; margin: 8px 0; }
+  th, td { border:1px solid var(--line); padding:7px 8px; text-align:left; vertical-align: top; }
+  th { background:var(--soft); white-space: nowrap; }
+  td.num { text-align:right; white-space: nowrap; }
+  .scroll { overflow-x:auto; }
+  .pick { outline: 2px solid var(--accent); }
+  ul, ol { padding-left: 1.3em; }
+  li { margin: 3px 0; }
+  .done { color: var(--muted); text-decoration: line-through; }
+  .date { display:inline-block; min-width: 92px; font-variant-numeric: tabular-nums; color: var(--muted); }
+  footer { margin-top: 40px; color: var(--muted); font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>우리 집 2027</h1>
+  <p class="sub">잔금 2027-02-16 · 마지막 갱신 2026-12-04 · 숫자는 추정치이며 은행 심사로 확정됩니다</p>
+
+  <nav>
+    <a href="#now">지금 결정</a>
+    <a href="#money">자금 구성</a>
+    <a href="#compare">대출안 비교</a>
+    <a href="#todo">할 일·일정</a>
+    <a href="#docs">서류</a>
+    <a href="#ask">지점 질문</a>
+  </nav>
+
+  <section id="now">
+    <h2>지금 결정된 것</h2>
+    <div class="card">
+      <p style="margin:0 0 6px">A안으로 간다: 디딤돌(신혼부부전용) 2억 1,800만 + 신용대출 약 2,150만</p>
+      <ul style="margin:0">
+        <li>은행 지점이 디딤돌 + 보금자리론을 같이 받는 복합대출은 취급하지 않기로 함 (잔금일 실행이 안 될 위험)</li>
+        <li>디딤돌은 집값의 70%에서 방공제 5,500만을 뺀 금액. 기금 계산 마법사 결과와 일치</li>
+        <li>30년 총이자가 보금자리론 단독보다 약 1억 700만 적음</li>
+      </ul>
+    </div>
+    <div class="card warn">
+      <b>주의</b> 신용대출 한도가 빠듯함. 디딤돌 상환액을 넣으면 신용대출 최대 약 2,120만(추정)으로, 필요한 2,150만과 거의 같음. 지점에서 실제 한도부터 확인. 모자라면 보험 해약금으로 메움.
+    </div>
+  </section>
+
+  <section id="money">
+    <h2>집값을 어떻게 내나 (매매가 3억 9,800만)</h2>
+    <div class="scroll">
+    <table>
+      <tr><th>구분</th><th>내용</th><th>금액</th></tr>
+      <tr><td>예금</td><td>계약금 3,980만(11/17 지급 완료) + 잔금 일부</td><td class="num">9,500만</td></tr>
+      <tr><td>전세보증금 반환</td><td>지금 전세에서 우리 몫 (2/16 퇴거 합의, 나머지는 전세대출 상환)</td><td class="num">5,000만</td></tr>
+      <tr><td>퇴직연금</td><td>남편 퇴직연금 주택구입 중도인출 (세후 추정)</td><td class="num">1,350만</td></tr>
+      <tr><td>디딤돌</td><td>신혼부부전용, 30년, 금리 약 2.75%</td><td class="num">2억 1,800만</td></tr>
+      <tr><td>신용대출</td><td>남편 명의, 금리 약 6% 가정</td><td class="num">2,150만</td></tr>
+      <tr><th colspan="2">합계</th><th class="num">3억 9,800만</th></tr>
+    </table>
+    </div>
+    <p class="sub">취득세·중개보수·등기 등 부대비용 약 500만은 예금에서 따로 냄</p>
+  </section>
+
+  <section id="compare">
+    <h2>대출안 비교</h2>
+    <div class="scroll">
+    <table>
+      <tr><th>안</th><th>구성</th><th>월 상환</th><th>30년 총이자</th><th>인테리어 자금</th></tr>
+      <tr class="pick"><td>A (선택)</td><td>디딤돌 2억 1,800만 + 신용 2,150만(5년 분할)</td><td>처음 5년 약 131만, 이후 89만</td><td class="num">약 1억 580만</td><td>없음</td></tr>
+      <tr><td>B</td><td>보금자리론 2억 3,950만 (4.8~5.1%)</td><td>126~130만</td><td class="num">약 2억 1,290만~</td><td>없음</td></tr>
+      <tr><td>B'</td><td>보금자리론 최대 2억 7,300만</td><td>143~148만</td><td class="num">약 2억 4,260만~</td><td>약 3,350만</td></tr>
+    </table>
+    </div>
+    <ul>
+      <li>처음 5년은 A가 B보다 매달 약 5만 더 냄 (신용대출 상환 때문). 6년째부터는 매달 약 37만 덜 냄</li>
+      <li>입주 전 인테리어 3,000만 이상이 꼭 필요하면 B'만 현금이 생김</li>
+    </ul>
+  </section>
+
+  <section id="todo">
+    <h2>할 일과 일정</h2>
+    <ul style="list-style:none; padding-left:0">
+      <li class="done"><span class="date">11/11</span> 토지거래허가</li>
+      <li class="done"><span class="date">11/17</span> 본계약 + 계약금 지급 (전자계약)</li>
+      <li><span class="date">이번 주</span> 중개사에서 2/16 퇴거로 고친 확약서·종료 확인서 받기</li>
+      <li><span class="date">12월 초</span> 디딤돌 자산심사 신청 (늦어도 12/18, 규정상 마감 12/28)</li>
+      <li><span class="date">12/17까지</span> 거래신고 + 자금조달계획서 제출 (초안 완성, 서류 모으는 중)</li>
+      <li><span class="date">다다음 주</span> 지점 재방문: 신용대출 한도·금리 확인</li>
+      <li><span class="date">12월~1월</span> 퇴직연금 중도인출 신청 (회사 승인, 무주택 증빙)</li>
+      <li><span class="date">1월 중순~하순</span> 지점에서 대출 서류 서명 (잔금 3~4주 전, 지점이 날짜 알려줌)</li>
+      <li><span class="date">1월</span> 법무사 견적, 취득세 감면 조건 확인</li>
+      <li><span class="date">2/16</span> 잔금 + 대출 실행 + 전세 퇴거 (같은 날, 송금 순서 미리 맞추기)</li>
+      <li><span class="date">잔금 후</span> 1개월 안에 전입 (집수리 사유서 내면 +2개월)</li>
+    </ul>
+    <div class="card warn">
+      <b>대출 신청 후~잔금까지 하지 말 것</b> 새 대출·카드론, 연체, 이직, 큰 돈 이동. 심사 조건이 바뀌면 문제가 될 수 있음.
+    </div>
+  </section>
+
+  <section id="docs">
+    <h2>자금조달계획서 준비 서류</h2>
+    <ul>
+      <li class="done">계약금 이체확인증</li>
+      <li class="done">지금 전세계약서</li>
+      <li>매매계약서 (전자계약 PDF)</li>
+      <li>예금 잔고증명서 (남편 명의, 제출 직전 날짜)</li>
+      <li>전세대출 부채증명서</li>
+      <li>퇴직연금 적립금 확인서</li>
+      <li>2/16 퇴거로 고친 확약서·종료 확인서</li>
+      <li>대출 증빙 미제출 사유서 (초안 있음, 서명만)</li>
+    </ul>
+  </section>
+
+  <section id="ask">
+    <h2>다음 지점 방문 때 물어볼 것</h2>
+    <ol>
+      <li>신용대출 금리·한도 (디딤돌 반영 후), 5년 분할인지 마이너스통장인지</li>
+      <li>신용대출을 디딤돌과 같은 날 잔금에 쓸 수 있는지, 디딤돌 심사에 영향 없는지</li>
+      <li>디딤돌 실제 금리 (전자계약 우대 0.1%p 적용 여부), 고정/변동</li>
+      <li>몇 년 뒤 인테리어 자금을 따로 빌릴 방법</li>
+    </ol>
+  </section>
+
+  <footer>정보 정리용 메모이며 금융 전문가 조언이 아닙니다.</footer>
+</main>
+</body>
+</html>
